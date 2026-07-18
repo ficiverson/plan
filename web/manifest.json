@@ -1,0 +1,12 @@
+{
+  "name": "Plan",
+  "short_name": "Plan",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F6FA",
+  "theme_color": "#3D5AFE",
+  "description": "Tableros kanban colaborativos, en tu propio Firebase.",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
