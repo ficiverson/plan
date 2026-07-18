@@ -1,6 +1,6 @@
 # Plan — Collaborative Kanban Boards
 
-A Trello-style app for organizing work with boards, columns and cards, shared with your team via invite codes. Runs on **web, Android, and iOS** from a single Flutter codebase. The backend is **Firebase** (Authentication + Cloud Firestore), so anyone who clones this repo gets their own independent instance with their own data.
+A kanban board app for organizing work with boards, columns and cards, shared with your team via invite codes. Runs on **web, Android, and iOS** from a single Flutter codebase. The backend is **Firebase** (Authentication + Cloud Firestore), so anyone who clones this repo gets their own independent instance with their own data.
 
 Same visual family and deployment process as [Share](https://github.com/ficiverson/share).
 
@@ -98,4 +98,4 @@ Your instance is live at `https://<your-project-id>.web.app`.
 
 ## Disclaimer
 
-Independent open-source project inspired by Trello. Not affiliated with, endorsed by, or connected to Trello or Atlassian.
+Independent open-source project inspired by popular kanban tools. Not affiliated with, endorsed by, or connected to any of them.
